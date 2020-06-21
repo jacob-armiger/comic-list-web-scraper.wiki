@@ -1,4 +1,3 @@
-# Web Scraping
 ## Preamble
 When I started this project, I thought the web scraping itself would be the hardest part. I discovered that for the scope of my project the scraping would be relatively easy, and it would be a greater challenge to parse the data I scrape.
 
