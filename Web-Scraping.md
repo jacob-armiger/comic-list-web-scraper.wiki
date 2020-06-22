@@ -17,7 +17,7 @@ To parse through the data you've pulled you'll need a tool that can read that da
 This method is a little overkill for the scope of this project but it was interesting to learn.  
 
 ### Notes on Web Scraping
-Web Scraping can be a quick and easy solution to get data off a website, but is also a very volatile method to get that data. Any changes made to the HTML on a website can break your web scraper due to how the HTML is read and processed([XPath](https://www.w3schools.com/xml/xpath_intro.asp)).  
+Web Scraping can be a quick and easy solution to extract data from a website, but it is also a very volatile method to get that data. Any changes made to the HTML on a website can break your web scraper due to how the HTML is read and processed([XPath](https://www.w3schools.com/xml/xpath_intro.asp)).  
 
 ### Further Reading/Documentation
 - [Docs: Requests](https://requests.readthedocs.io/en/master/)
