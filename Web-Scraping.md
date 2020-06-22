@@ -20,8 +20,8 @@ This method is a little overkill for the scope of this project but it was intere
 Web Scraping can be a quick and easy solution to get data off a website, but is also a very volatile method to get that data. Any changes made to the HTML on a website can break your web scraper due to how the HTML is read and processed([XPath](https://www.w3schools.com/xml/xpath_intro.asp)).  
 
 ### Further Reading/Documentation
-- [Requests Docs](https://requests.readthedocs.io/en/master/)
-- [Beautiful Soup 4 Docs](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
-- [lxml Docs](https://lxml.de/index.html)
+- [Docs: Requests](https://requests.readthedocs.io/en/master/)
+- [Docs: Beautiful Soup 4](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
+- [Docs: lxml](https://lxml.de/index.html)
 - [General Web Scraping Info](https://www.parsehub.com/blog/what-is-web-scraping/)
 - [Requests usage](https://www.pythonforbeginners.com/requests/using-requests-in-python/)
